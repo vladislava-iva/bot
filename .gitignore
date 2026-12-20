@@ -1,0 +1,14 @@
+# Clojure
+.cpcache/
+target/
+
+# IDE
+.idea/
+.vscode/
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+.venv/
